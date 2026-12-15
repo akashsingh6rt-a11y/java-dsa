@@ -1,6 +1,6 @@
 package day6;
 
-public class lInkedlist {
+public class LinkedList {
     static class Node{
         int data;
         Node next;
@@ -29,24 +29,25 @@ public class lInkedlist {
         while(curr!=null){
             Node next = curr.next;
             curr.next = prev;
-            prev = next;
+            prev = curr;
             curr = next;
-        head =prev;
 
         }
-        display(head);
-        int eve=0,odd=0;
-        int sum =0;
-        int max=curr.data;
-        int min=curr.data;
-        while(curr!=null){
+                head =prev;
 
-           if(max<curr.data){//find the max valus;
-            max=curr.data;
-           }
-           if(min>curr.data){
-            min=curr.data;
-           }
+        display(head);
+        // int eve=0,odd=0;
+        // int sum =0;
+        // int max=curr.data;
+        // int min=curr.data;
+        // while(curr!=null){
+
+        //    if(max<curr.data){//find the max valus;
+        //     max=curr.data;
+        //    }
+        //    if(min>curr.data){
+        //     min=curr.data;
+        //    }
            curr=curr.next;
         //       if(curr.data%2==0){
         //     eve+=curr.data;
@@ -57,13 +58,12 @@ public class lInkedlist {
         //     sum=sum+curr.data;
         //     curr=curr.next;
          }
-         System.out.println(max);
-         System.out.println(min);
-        System.out.println(sum);
-         System.out.println("even sum:" + eve + " Odd sum:" + odd);
+        //  System.out.println(max);
+        //  System.out.println(min);
+        // System.out.println(sum);
+        //  System.out.println("even sum:" + eve + " Odd sum:" + odd);
       
         // System.out.println(n1.data+ "--->" +n2.data+"--->"+n3.data+"--->"+n4.data+"--->"+n5.data+"--->"+n6.data+"--->"+n6.next);
-    }
     static Node build(int... values){
         Node head = null, tail =null;
         for(int value: values){

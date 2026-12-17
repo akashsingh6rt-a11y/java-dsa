@@ -1,0 +1,27 @@
+package day8;
+import java.util.*;
+
+import day3.stack;
+public class larp01 {
+        static List<String> build(int n){
+            List<String> ans =  new ArrayList<>();
+            ans.add(" ");
+            System.out.println("Before Entering into loop: ");
+            System.out.println("ans =" + ans);
+            for(int i =0; i<n; i++){
+                List<String> next = new ArrayList<>();
+                for(String s: ans)
+                     for(char c: "01".toCharArray())
+                       next.add(s+c);
+                ans = next;
+                System.out.println((i+1) +" iterations: ");
+                System.out.println("ans = " + ans);
+            }
+            return ans;
+
+        }
+        public static void main(String[] args) {
+            build(3);
+        }
+    
+}

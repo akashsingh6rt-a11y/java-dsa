@@ -56,12 +56,12 @@ static int counts=0;
         }
         
     }
-    static void primepalindrome(int prime){
-        int p = prime;
-        if(prime>0){
-            if(prime%)
-        }
-    }
+    // static void primepalindrome(int prime){
+    //     int p = prime;
+    //     if(prime>0){
+    //         if(prime%)
+    //     }
+    // }
 
     public static void main(String[] args) {
         // printeven(10);
